@@ -68,7 +68,7 @@ Both views are publicly linked. Never hide offers from people or change them for
 
 ## Checks
 
-The optional HTML checker uses only the Python standard library. See the Italian technical guides.
+The optional HTML checker uses only the Python standard library. See the English technical guides.
 
 [Python 3.9+](scripts/check_views.py) · [QA](references/qa.md) · [Skill](SKILL.md) · [Discovery](references/discovery.md) · [Brief](references/brief.md) · [Build](references/build.md)
 

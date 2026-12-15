@@ -68,7 +68,7 @@ git clone https://github.com/tonypalmisano/dual-site.git "$HOME/.claude/skills/d
 
 ## 验证
 
-可选的 HTML 检查工具只使用 Python 标准库。技术指南为意大利语。
+可选的 HTML 检查工具只使用 Python 标准库。技术指南为英语。
 
 [Python 3.9+](scripts/check_views.py) · [QA](references/qa.md) · [Skill](SKILL.md) · [Discovery](references/discovery.md) · [Brief](references/brief.md) · [Build](references/build.md)
 

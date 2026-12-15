@@ -1,34 +1,34 @@
-# Analisi iniziale e ripresa del lavoro
+# Project discovery and continuity
 
-## Seleziona il percorso
+## Choose a workflow
 
-Leggi prima le istruzioni locali e la richiesta. Individua il sito pertinente nella cartella di lavoro. Se ci sono più siti e manca un criterio per scegliere, chiedi quale trattare. Con il solo comando avvia l’analisi e proponi il percorso. Verifica e progettazione restano tali anche quando trovi codice modificabile.
+Read local instructions and the request. Identify the relevant site in the workspace. If several fit and nothing distinguishes them, ask which to use. With a bare command, inspect the project and propose a workflow. Finding editable code does not expand an audit or planning request.
 
-- **Nuovo sito** — in assenza di contenuti reali, usa i materiali del cliente e avvia l’intervista sui campi scoperti. Un tema dimostrativo non identifica l’attività.
-- **Sito in sviluppo** — precompila dal codice corrente, comprese le modifiche locali. Distingui contenuti effettivi, bozze, dati dimostrativi e percorsi non ancora collegati. Completa le due viste nel progetto secondo l’incarico.
-- **Sito esistente** — confronta le pagine disponibili con le sorgenti accessibili. Preserva URL, design e funzionalità. Aggiungi le viste mancanti. Se hai solo il sito pubblico, segnala ciò che puoi dedurre e i limiti di accesso per l’integrazione.
-- **Viste già presenti** — riesegui l’analisi a ogni invocazione. Confronta contenuti, traduzioni e scelte salvate con lo stato corrente. Usa il diff se conosci la revisione precedente, altrimenti controlla l’intera mappa. Rigenera e verifica le parti interessate e le relative dipendenze. Non installare monitoraggi o hook in automatico.
+- **New site** — Use client materials and interview for missing information. A starter theme does not establish business facts.
+- **Work in progress** — Prefill from current code, including local edits. Distinguish real content, drafts, examples and unlinked routes. Complete both views within the requested scope.
+- **Existing site** — Compare available pages with accessible sources. Preserve URLs, design and behavior. Add missing views. With only public access, explain what you inferred and what integration access is missing.
+- **Paired views already present** — Repeat discovery on invocation. Compare content, translations and stored decisions against the current state. Use a diff when the prior revision is known, otherwise check the full map. Regenerate and verify affected content and dependencies. Do not automatically install monitors or hooks.
 
-## Precompila prima di chiedere
+## Gather evidence before asking
 
-1. Esamina documentazione pertinente, manifest, routing, configurazione delle lingue, componenti usati, pagine, cataloghi, file di traduzione e dati pubblici del CMS accessibile. Controlla home, servizi, prezzi, FAQ, contatti, moduli, selettori, metadati e dati strutturati. Confronta con il risultato renderizzato quando disponibile. Evita segreti, contatti privati, log e archivi clienti.
-2. Associa ogni campo del questionario pertinente a valore, fonte precisa (percorso e chiave o URL), stato e ambito. Distingui dichiarazioni dell’utente, osservazioni, deduzioni, dati mancanti e conflitti. Rispetta le correzioni dell’utente. Se codice e produzione divergono, separa ciò che è in sviluppo da ciò che è già online.
-3. Riassumi le scoperte in poche righe. Fai solo domande che incidono sull’incarico. Non usare dati fittizi, testi ereditati dal tema o esempi della skill come prove aziendali.
+1. Inspect relevant documentation, manifests, routes, locale configuration, components in use, pages, catalogs, translation files and accessible public CMS data. Check home, services, pricing, FAQs, contacts, forms, selectors, metadata and structured data. Compare rendered pages where possible. Avoid secrets, private contacts, logs and customer records.
+2. Record each relevant field with value, precise source (path and key or URL), status and scope. Separate user statements, observations, inferences, omissions and conflicts. Honor user corrections. When code differs from production, describe development and live states separately.
+3. Summarize the findings briefly. Ask only questions that affect the assignment. Exclude fixtures, inherited theme copy and skill examples from business evidence.
 
-## Tre decisioni distinte
+## Three distinct decisions
 
-**Lingue.** Confronta lingue abilitate nel routing o CMS, pagine raggiungibili, contenuti tradotti e selettore. Controlla anche lingua predefinita e fallback. Un catalogo isolato, un locale disabilitato o una pagina che ripete la lingua di fallback non provano che la traduzione sia attiva. Segnala separatamente eventuali lingue parziali e le pagine mancanti. Distingui lingua sorgente, lingua principale e varianti regionali.
+**Languages.** Cross-check enabled routes or CMS locales, reachable pages, actual translations and the language selector. Inspect defaults and fallback behavior. A standalone catalog, disabled locale or fallback copy does not establish an active translation. Report partial locales and missing pages separately. Distinguish source language, primary language and regional variants.
 
-- Se non rilevi alcuna lingua utilizzabile, chiedi all’utente di indicare lingue desiderate e principale. Con una lingua rilevata, indicagliela e chiedi se mantenerla da sola o quali altre aggiungere.
-- Con più lingue, elenca quelle attive e chiedi «Quali altre lingue vuoi aggiungere, se ce ne sono?». Se la principale resta ambigua, chiedi anche quale usare. Non richiedere l’elenco da zero. Non rimuovere lingue per omissione.
-- Applica solo aggiunte esplicitamente scelte. Una richiesta come «conserva le lingue attuali» o «aggiungi il francese» risolve la domanda. Anche una delega generale sulle decisioni tecniche lascia la scelta di nuove lingue all’utente. Il silenzio non autorizza traduzioni aggiuntive. Continua intanto sulle lingue attive. Nelle riprese dello stesso incarico rispetta la risposta già data. Per un nuovo brief riapri la scelta delle aggiunte.
+- With no usable language, ask for desired languages and the primary one. With one active language, name it and ask whether to retain it alone or add others.
+- With several, list them and ask which others to add, if any. Clarify the primary language only when ambiguous. Never ask for the entire list again or remove locales by omission.
+- Add only languages explicitly selected. “Keep current languages” or “add French” settles the question. General technical delegation leaves new languages to the user. Silence authorizes no additions. Continue with active languages. Carry answers forward within the same assignment and revisit additions for a new brief.
 
-**Target commerciale.** Ricava segmenti, ruoli, aree geografiche e bisogni da offerta, testi, casi reali e percorsi di acquisto. Riporta gli indizi più utili. Se è una deduzione, proponila espressamente all’utente perché possa confermarla, arricchirla o sostituirla. Se mancano indizi, chiedi il pubblico desiderato. Mantieni provvisori i contenuti che dipendono da un segmento incerto. Se l’utente lo ha già definito, usalo direttamente. Propaga eventuali correzioni a offerta, messaggi, domande e percorsi di entrambe le viste.
+**Commercial audience.** Infer segments, roles, geography and needs from the offer, copy, real case studies and purchasing paths. Cite the strongest evidence. Present inferences for confirmation, enrichment or replacement. Ask who the audience is when there is no evidence. Keep segment-dependent content provisional until resolved. Use an audience supplied by the user directly. Carry corrections into offers, messaging, questions and user journeys across both views.
 
-**Obiettivi strategici.** Usa le priorità esplicite del brief. In alternativa cerca segnali coerenti tra proposta di valore, azioni prominenti e loro destinazione effettiva. Un calendario collegato da tutte le pagine dei servizi può sostenere l’obiettivo di ottenere appuntamenti. Un link generico «Contatti» da solo è debole. Riepiloga un obiettivo ben sostenuto come deduzione e procedi senza chiederne la conferma. Se segnali assenti o contrastanti lasciano più priorità plausibili, chiedi quale risultato conta di più. Non inventare obiettivi numerici o decisioni di espansione.
+**Strategic goals.** Prefer explicit priorities. Otherwise look for agreement between the value proposition, prominent calls to action and their actual destinations. A calendar linked from every service page can support an appointment goal. A generic contact link alone is weak evidence. State a supported goal as an inference and proceed without asking for confirmation. If evidence is missing or conflicting, ask which outcome takes priority. Never invent numerical targets or expansion plans.
 
-## Continuità del brief
+## Retain project decisions
 
-Per incarichi di implementazione o aggiornamento riusa la sede privata del brief di progetto, se disponibile. Altrimenti, in un repository Git scrivibile, usa una nota locale non versionata nel percorso restituito da `git rev-parse --git-path dual-site/brief.md` se esterno all’output pubblico. Nei monorepo separa i siti per percorso relativo. Se non esiste una sede privata idonea, restituisci il riepilogo riutilizzabile in chat. Per richieste di sola analisi o progettazione non scrivere note salvo richiesta.
+For implementation and updates, reuse a private project brief if available. Otherwise, in a writable Git repository, use an untracked local note at the path returned by `git rev-parse --git-path dual-site/brief.md` only if outside public output. Separate monorepo sites by relative path. Without suitable private storage, return a reusable summary in chat. For analysis or planning only, write notes only on request.
 
-Conserva solo scelte utili, fonti, stato, revisioni e punti aperti. Separa target confermato da ipotesi e lingue attive da aggiunte richieste. Rileggi le fonti quando cambiano, preserva le annotazioni dell’utente e aggiorna solo il perimetro interessato. Comunica dove hai salvato la nota. Non esportarla nel sito né usarla come fonte pubblica.
+Keep useful decisions, evidence, status, revisions and open questions. Separate confirmed audiences from assumptions and active locales from requested additions. Revisit changed sources, preserve user annotations and update only affected scope. Report where the note was saved. Never ship it with the site or cite it publicly.

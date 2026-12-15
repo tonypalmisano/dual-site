@@ -1,45 +1,45 @@
-# Intervista per il sito
+# Adaptive website interview
 
-Parti dal brief precompilato durante l’analisi iniziale. Raggruppa al massimo tre domande correlate per turno. Offri esempi se l’utente non conosce un termine. Accetta testo libero, link o documenti al posto di un modulo. Seleziona solo le domande rimaste senza risposta, anche quando si riprende un lavoro.
+Start from the prefilled brief. Ask up to three related questions per turn in the user's language. Offer examples for unfamiliar terms. Accept free text, URLs or documents. Ask only unresolved questions, including when resuming work.
 
-## Apertura se parti da zero
+## Starting from scratch
 
-> 1. Come si chiama l’attività, in quale settore opera e quali servizi o prodotti vuoi mettere in primo piano?
-> 2. A chi ti rivolgi, dove e cosa vuoi che faccia chi visita il sito, per esempio prenotare, chiedere un preventivo o acquistare?
-> 3. In quali lingue vuoi entrambe le versioni? Quale sarà la principale? Ci sono paesi o varianti regionali da distinguere?
+> 1. What is your business called, what industry are you in and which services or products should the site highlight?
+> 2. Who do you serve, where and what should visitors do, such as book, request a quote or buy?
+> 3. Which languages should both views support? Which is primary? Are there countries or regional variants to distinguish?
 
-## Esempio per un sito già bilingue
+## Example for an existing bilingual site
 
-> Ho trovato pagine in italiano e inglese, con italiano come lingua principale. Il percorso «Prenota una demo» porta al calendario commerciale, quindi considero prioritaria la prenotazione di demo.
+> I found Italian and English pages with Italian as the primary language. The “Book a demo” path leads to the sales calendar, so I’m treating demo bookings as the primary goal.
 >
-> 1. Quali altre lingue vuoi aggiungere, se ce ne sono?
-> 2. Dai casi studio e dalle pagine dei servizi deduco che il pubblico principale siano i responsabili acquisti delle PMI manifatturiere. Confermi, vuoi includere altri segmenti o correggere questa lettura?
+> 1. Which other languages would you like to add, if any?
+> 2. Based on your case studies and service pages, I think you mainly serve purchasing managers at small and midsize manufacturers. Does that fit, or would you add or change any segments?
 
-Adatta l’esempio alle evidenze. Se l’obiettivo resta incerto, chiedi quale risultato privilegiare indicando le alternative emerse. Chiarisci cosa cambiare solo quando il perimetro è ambiguo.
+Adapt this example to the evidence. When goals remain unclear, ask which outcome matters most using the plausible alternatives. Clarify what to change only when scope is ambiguous.
 
-## Approfondimenti condizionali
+## Conditional follow-ups
 
-| Quando | Informazioni da raccogliere |
+| Context | Information to collect |
 |---|---|
-| Offerta | Per chi è adatta, problema risolto, cosa include ed esclude, modalità, tempi, prerequisiti, differenze documentabili rispetto alle alternative. Quali prezzi sono pubblici? Importo fisso, minimo o preventivo, unità, valuta, imposte, durata e condizioni? |
-| Clienti | Quali domande e obiezioni arrivano prima della scelta? Chiedi esempi anonimizzati. Quali risposte, dati, recensioni, risultati e certificazioni sono verificabili e utilizzabili? |
-| Attività locale | Sedi e zone servite, orari e fuso, chiusure, appuntamenti, accessibilità, lingue effettivamente parlate, contatti pubblici e mappe. |
-| Ospitalità o eventi | Capienza per allestimento, dotazioni, date, stagionalità, disponibilità in tempo reale, prenotazioni e cancellazioni. |
-| Vendita online | Varianti, disponibilità, mercati, consegna, resi, pagamenti, catalogo di riferimento e integrazione del carrello. |
-| Servizi professionali o software | Fasi, requisiti, compatibilità, piani, prova, assistenza, tempi di risposta e limiti contrattuali documentati. |
-| Lingue e mercati | Lingua dei testi sorgente, lingua iniziale, traduzioni esistenti, registro, glossario, nomi da preservare, chi revisiona, quali offerte/contatti cambiano per mercato. Distingui le lingue di interfaccia, assistenza ed erogazione del servizio. |
-| Identità e pagine | Logo, colori, font, tono, immagini con diritti d’uso, siti di riferimento e cosa piace, pagine obbligatorie, materiali disponibili, esigenze di accessibilità. |
-| Azione e gestione | Recapiti pubblici, campi indispensabili, destinazione dei moduli, cosa avviene dopo il clic, prenotazioni/CRM, chi aggiorna prezzi e domande, frequenza e responsabile delle verifiche. |
-| Vincoli tecnici | Dominio e URL da mantenere, hosting, CMS e repository, reindirizzamenti, dati già disponibili, prestazioni, scadenze e integrazioni. Proponi valori predefiniti per decisioni delegabili. |
-| Pubblicazione | Mercati e dati trattati, testi legali approvati, analytics, cookie, eventuali limiti di accesso per crawler. Chiedi i nomi delle variabili necessarie, mai password o chiavi in chat. |
+| Offer | Intended users, problem solved, inclusions, exclusions, delivery method, timing, prerequisites and demonstrable differences. Which prices are public? Fixed, starting at or by quote? Unit, currency, taxes, validity and conditions. |
+| Customers | Common questions and objections before purchase. Ask for anonymized examples. Which answers, figures, testimonials, results and certifications are verifiable and approved for use? |
+| Local business | Locations, service area, hours, time zone, closures, appointments, accessibility, spoken languages, public contacts and maps. |
+| Hospitality or events | Capacity by layout, amenities, dates, seasonality, live availability, reservations and cancellations. |
+| Online retail | Variants, stock, markets, shipping, returns, payments, authoritative catalog and cart integration. |
+| Professional services or software | Stages, requirements, compatibility, plans, trials, support, response times and documented contractual limits. |
+| Languages and markets | Source and primary languages, existing translations, register, glossary, protected names, reviewers and market-specific offers or contacts. Distinguish interface, support and service delivery languages. |
+| Identity and pages | Logo, colors, fonts, tone, licensed images, reference sites and preferred details, mandatory pages, available materials and accessibility needs. |
+| Actions and ownership | Public contacts, essential fields, form destinations, post-click behavior, booking or CRM integrations, who updates prices and answers, review frequency and owner. |
+| Technical constraints | Domain and URLs to preserve, hosting, CMS, repository, redirects, available data, performance, deadlines and integrations. Suggest defaults for delegated choices. |
+| Publication | Markets and data processed, approved legal text, analytics, cookies and crawler restrictions. Ask for required environment variable names only. Never request passwords or keys in chat. |
 
-## Risultato riutilizzabile
+## Reusable brief
 
-Mantieni un riepilogo di lavoro con obiettivo, destinatari, mercati, lingue, offerta, identità visiva, canali, funzioni, fonti e vincoli. Per ogni fatto distingui confermato, da verificare, riservato. Ometti informazioni riservate dagli output pubblici inclusi bundle, metadati e file scaricabili. Se salvi il brief, usa un percorso privato appropriato al progetto.
+Track goals, audiences, markets, locales, offers, visual identity, channels, features, sources and constraints. Mark facts as confirmed, pending verification or private. Exclude private information from all public output including bundles, metadata and downloads. Store a saved brief privately as described in [project discovery](discovery.md).
 
-Per ogni domanda registra intento, risposta, prova, eccezioni, pagina, azione e lingue coperte. Esempio inventato per un laboratorio di ceramica:
+For each question record intent, answer, evidence, exceptions, page, action and supported languages. Fictional pottery studio example:
 
-- Dato confermato nel brief di esempio — il corso del sabato è per principianti, richiede prenotazione e include materiali. Il prezzo non è indicato.
-- Domanda — «Non ho mai usato il tornio. Posso partecipare sabato e devo portare l’argilla?»
-- Risposta — «Sì, il corso del sabato accoglie principianti. I materiali sono inclusi. Prenota prima di venire.» Collega il calendario verificato. Non promettere posti liberi o prestazioni gratuite.
-- Se il calendario indica solo venerdì, chiedi quale fonte è aggiornata e lascia in sospeso il giorno in entrambe le viste.
+- The example brief confirms that Saturday classes welcome beginners, require booking and include materials. It gives no price.
+- Question — “I’ve never used a pottery wheel. Can I attend on Saturday and do I need to bring clay?”
+- Answer — “Yes, beginners are welcome on Saturdays. Materials are included. Please book before coming.” Link to the verified calendar. Never imply free admission or available places.
+- If the calendar lists Friday only, ask which source is current and withhold the weekday in both views until resolved.

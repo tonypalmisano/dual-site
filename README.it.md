@@ -68,7 +68,7 @@ Le due viste hanno link pubblici. Evita offerte nascoste alle persone o diverse 
 
 ## Verifiche
 
-Il verificatore HTML facoltativo usa solo la libreria standard di Python. Consulta le guide tecniche in italiano.
+Il verificatore HTML facoltativo usa solo la libreria standard di Python. Consulta le guide tecniche in inglese.
 
 [Python 3.9+](scripts/check_views.py) · [QA](references/qa.md) · [Skill](SKILL.md) · [Discovery](references/discovery.md) · [Brief](references/brief.md) · [Build](references/build.md)
 

@@ -68,7 +68,7 @@ Beide Ansichten sind öffentlich verlinkt. Verberge keine Angebote vor Menschen 
 
 ## Prüfung
 
-Das optionale HTML-Prüfskript nutzt nur die Python-Standardbibliothek. Die technischen Anleitungen sind auf Italienisch.
+Das optionale HTML-Prüfskript nutzt nur die Python-Standardbibliothek. Die technischen Anleitungen sind auf Englisch.
 
 [Python 3.9+](scripts/check_views.py) · [QA](references/qa.md) · [Skill](SKILL.md) · [Discovery](references/discovery.md) · [Brief](references/brief.md) · [Build](references/build.md)
 

@@ -68,7 +68,7 @@ Les deux vues sont accessibles par des liens publics. Évitez de cacher des offr
 
 ## Vérification
 
-Le vérificateur HTML facultatif utilise uniquement la bibliothèque standard de Python. Consultez les guides techniques en italien.
+Le vérificateur HTML facultatif utilise uniquement la bibliothèque standard de Python. Consultez les guides techniques en anglais.
 
 [Python 3.9+](scripts/check_views.py) · [QA](references/qa.md) · [Skill](SKILL.md) · [Discovery](references/discovery.md) · [Brief](references/brief.md) · [Build](references/build.md)
 
