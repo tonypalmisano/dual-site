@@ -3,7 +3,7 @@ name: dual-site
 description: "Progetta, realizza o verifica siti multilingue in due versioni coordinate, visuale per persone e testuale per agenti AI. Usala su siti nuovi, in sviluppo o esistenti. Ricava il brief dal codice, intervista l’utente sui punti aperti e sincronizza le due viste. Also for multilingual human and AI-agent websites."
 ---
 
-# Un sito, due viste per lingua
+# Dual-Site by XIDOA
 
 Rispondi nella lingua dell’interlocutore. Interpreta il testo dopo il comando come brief o richiesta. Anche con il solo comando analizza prima il progetto indicato o la cartella corrente. Risolvi i percorsi delle risorse rispetto a questo SKILL.md.
 
@@ -27,7 +27,7 @@ Segui [architettura e localizzazione](references/build.md) per progettare o modi
 - **Sito visuale** con identità riconoscibile, contenuto semantico, media pertinenti, navigazione accessibile e un percorso funzionante verso l’azione principale.
 - **Sito per agenti** con indice, schede testuali leggere in HTML, risposte specifiche e link diretti alle azioni e alle pagine visuali. Deve funzionare senza JavaScript, immagini, cookie o login per il contenuto pubblico. Un file di istruzioni per crawler da solo è insufficiente.
 
-Collega le due viste e le traduzioni corrispondenti. Mantieni i fatti importanti visibili anche a una persona. Scegli il formato tramite URL espliciti. Evita barriere iniziali, reindirizzamenti forzati per identità, testo nascosto e promesse esclusive ai bot. Non modificare DNS, pubblicare, attivare servizi o inviare moduli reali senza autorizzazione pertinente.
+Collega le due viste e le traduzioni corrispondenti. Mantieni i fatti importanti visibili anche a una persona. Scegli il formato tramite URL espliciti. Applica la [verifica anti-cloaking](references/qa.md#anti-cloaking) quando verifichi un sito. Evita barriere iniziali, reindirizzamenti forzati per identità, testo nascosto e promesse esclusive ai bot. Non modificare DNS, pubblicare, attivare servizi o inviare moduli reali senza autorizzazione pertinente.
 
 ## 4. Verifica e consegna
 

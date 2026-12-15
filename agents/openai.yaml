@@ -1,4 +1,4 @@
 interface:
-  display_name: "Siti multilingue per persone e agenti AI"
+  display_name: "Dual-Site by XIDOA"
   short_description: "Dal brief alle due versioni del sito in ogni lingua"
   default_prompt: "Usa $dual-site per analizzare prima il progetto, chiedermi solo le decisioni aperte e creare le due versioni del sito per persone e agenti AI."
