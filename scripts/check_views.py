@@ -80,15 +80,15 @@ def strings(values, label):
 
 
 def locales(values):
-    result = strings(values, "elenco lingue mancante o vuoto")
-    require(len({x.lower() for x in result}) == len(result), "lingue duplicate")
+    result = strings(values, "missing or empty locale list")
+    require(len({x.lower() for x in result}) == len(result), "duplicate locales")
     return set(result)
 
 
 def read_page(root, name, url):
     path = (root / name).resolve(strict=True)
     require(not Path(name).is_absolute() and root in path.parents and path.is_file(),
-            f"percorso non valido {name}")
+            f"invalid path {name}")
     return Page(path, url)
 
 
@@ -97,30 +97,30 @@ def run(args):
     root = args.root.resolve(strict=True)
     languages = locales(config["locales"])
     pages = config["pages"]
-    require(isinstance(pages, list) and pages, "nessuna pagina")
+    require(isinstance(pages, list) and pages, "no pages")
     seen_ids, seen_urls, covered = set(), set(), set()
     errors = []
     count = 0
     for item in pages:
         key, views = item["id"], item["views"]
         require(isinstance(key, str) and key.strip() and key not in seen_ids,
-                f"ID vuoto o duplicato {key}")
+                f"empty or duplicate ID {key}")
         seen_ids.add(key)
         expected = locales(item["locales"]) if "locales" in item else languages
         require(expected <= languages and set(views) == expected,
-                f"{key} lingue attese {sorted(expected)}, trovate {sorted(views)}")
+                f"{key} expected locales {sorted(expected)}, found {sorted(views)}")
         covered.update(expected)
         mode = item.get("agentCanonical", "human")
-        require(mode in ("self", "human"), f"{key} agentCanonical non valido")
+        require(mode in ("self", "human"), f"{key} invalid agentCanonical")
         for lang, spec in views.items():
-            facts = strings(spec["facts"], f"{key} {lang} fatti mancanti")
+            facts = strings(spec["facts"], f"{key} {lang} missing facts")
             count += 1
             for role, field, target in [("human", "url", "agentUrl"), ("agent", "agentUrl", "url")]:
                 url = spec[field]
                 parts = urlsplit(url)
                 require(parts.scheme in ("http", "https") and parts.hostname and
                         "#" not in url and not re.search(r"\s", url) and url not in seen_urls,
-                        f"URL non assoluto, duplicato o non valido {url}")
+                        f"relative, duplicate or invalid URL {url}")
                 seen_urls.add(url)
                 doc = read_page(root, spec[role], url)
 
@@ -128,29 +128,29 @@ def run(args):
                     if not ok:
                         errors.append(f"{key} [{lang}/{role}] {message}")
 
-                check(doc.lang.lower() == lang.lower(), f"lang errato ({doc.lang})")
-                check(normalize(" ".join(doc.title)), "title assente")
-                check(normalize(" ".join(doc.heading)), "h1 assente")
-                check(spec[target] in doc.links, f"link assente verso {spec[target]}")
+                check(doc.lang.lower() == lang.lower(), f"incorrect lang ({doc.lang})")
+                check(normalize(" ".join(doc.title)), "missing title")
+                check(normalize(" ".join(doc.heading)), "missing h1")
+                check(spec[target] in doc.links, f"missing link to {spec[target]}")
                 body = normalize(" ".join(doc.body))
                 for fact in facts:
                     pattern = r"(?<!\w)" + re.escape(normalize(fact)) + r"(?!\w)"
-                    check(re.search(pattern, body), f"testo atteso assente «{fact}»")
+                    check(re.search(pattern, body), f"missing expected text {fact!r}")
                 if role == "agent":
-                    check(not doc.heavy, f"elementi non leggeri {sorted(doc.heavy)}")
+                    check(not doc.heavy, f"active scripts or heavy media {sorted(doc.heavy)}")
                 if args.skip_seo:
                     continue
                 own = role == "human" or mode == "self"
-                check(doc.canon == [url if own else spec["url"]], "canonical errato o mancante")
+                check(doc.canon == [url if own else spec["url"]], "incorrect or missing canonical")
                 if own and len(views) > 1:
                     expected_alts = {loc.lower(): [v[field]] for loc, v in views.items()}
                     actual = {k: v for k, v in doc.alts.items() if k != "x-default"}
-                    check(actual == expected_alts, "hreflang incompleti o incoerenti")
-    require(covered == languages, f"lingue senza pagine {sorted(languages - covered)}")
+                    check(actual == expected_alts, "incomplete or inconsistent hreflang")
+    require(covered == languages, f"locales without pages {sorted(languages - covered)}")
     for error in errors:
         print(error, file=sys.stderr)
-    print(f"{count} coppie, {len(covered)} lingue, {len(errors)} errori"
-          + (" (SEO esclusa)" if args.skip_seo else ""))
+    print(f"{count} pairs, {len(covered)} locales, {len(errors)} errors"
+          + (" (SEO skipped)" if args.skip_seo else ""))
     return int(bool(errors))
 
 

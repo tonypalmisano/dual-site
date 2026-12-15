@@ -68,7 +68,7 @@ git clone https://github.com/tonypalmisano/dual-site.git "$HOME/.claude/skills/d
 
 ## 検証
 
-任意の HTML 検証ツールは Python 標準ライブラリのみを使います。技術資料はイタリア語です。
+任意の HTML 検証ツールは Python 標準ライブラリのみを使います。技術資料は英語です。
 
 [Python 3.9+](scripts/check_views.py) · [QA](references/qa.md) · [Skill](SKILL.md) · [Discovery](references/discovery.md) · [Brief](references/brief.md) · [Build](references/build.md)
 

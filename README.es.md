@@ -68,7 +68,7 @@ Ambas vistas tienen enlaces públicos. Evita ocultar ofertas a las personas o ca
 
 ## Verificación
 
-El verificador HTML opcional solo usa la biblioteca estándar de Python. Consulta las guías técnicas en italiano.
+El verificador HTML opcional solo usa la biblioteca estándar de Python. Consulta las guías técnicas en inglés.
 
 [Python 3.9+](scripts/check_views.py) · [QA](references/qa.md) · [Skill](SKILL.md) · [Discovery](references/discovery.md) · [Brief](references/brief.md) · [Build](references/build.md)
 
